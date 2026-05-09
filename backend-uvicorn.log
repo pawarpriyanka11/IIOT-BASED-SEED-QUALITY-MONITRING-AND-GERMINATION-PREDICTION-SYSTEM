@@ -1,0 +1,627 @@
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58631 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41419 - "GET /health HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58632 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.183:41441 - "POST /api/seeds/capture?device_id=test&filename=test-seed.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58633 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41448 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41448 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58634 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58635 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58636 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58637 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58638 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58639 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58640 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58641 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:58642 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41698 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41741 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41744 - "OPTIONS /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41740 - "OPTIONS /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41742 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41743 - "OPTIONS /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41739 - "OPTIONS /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41744 - "OPTIONS /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41740 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41741 - "OPTIONS /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41742 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41743 - "OPTIONS /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41739 - "OPTIONS /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41744 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41740 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41741 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41743 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41742 - "GET /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41739 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41744 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41741 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41740 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41742 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41743 - "GET /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41740 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41751 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41753 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41750 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41752 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41755 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41756 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41757 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41758 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41760 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41762 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41761 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41763 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41764 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41767 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41766 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41765 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41773 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41775 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41774 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41776 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41780 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41782 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41781 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41779 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41805 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41804 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41807 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41806 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41808 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41809 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41811 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41810 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41812 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41813 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41815 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41814 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41816 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41817 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41818 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41819 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41821 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41823 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41820 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41822 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41829 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41832 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41830 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41831 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41834 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41836 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41833 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41835 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55438 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41838 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41839 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41840 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41841 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41843 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41842 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41844 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41845 - "GET /api/seeds/history HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55439 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41852 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41851 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41849 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41850 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55440 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41859 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41858 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41861 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41860 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41865 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41866 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41868 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41867 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55441 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41870 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41869 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41871 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41872 - "GET /api/seeds/history HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55442 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41875 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41878 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41876 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41877 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41882 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41883 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41885 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41884 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55443 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41888 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41889 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41891 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41890 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55444 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41893 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41892 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41894 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41895 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41898 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41899 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41900 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41901 - "GET /api/seeds/history HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:55445 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41904 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41905 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41907 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41906 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41917 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41916 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41915 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41918 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41920 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41922 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41919 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41921 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41925 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41926 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41928 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41927 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41931 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41932 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41934 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41933 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41936 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41937 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41938 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41936 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41939 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41940 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41942 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41941 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41945 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41947 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41944 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41946 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:56173 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41952 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41951 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41953 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41954 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41960 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41961 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41962 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41963 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41969 - "GET /api/seeds/images/77f97814-850f-4508-9976-c6f387cd4531.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41967 - "GET /api/seeds/images/1aab3163-87c6-4d15-9038-f73dd491585a.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41966 - "GET /api/seeds/images/f07f8c69-85e3-48d4-9950-74a842950c77.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41965 - "GET /api/seeds/images/8d2a97f7-83bd-44ab-94d9-36bc75625a23.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41970 - "GET /api/seeds/images/6a6f27d7-b6ae-4d4f-b95a-4f8a0f9281bf.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41973 - "GET /api/seeds/images/23f9ee63-04b0-446e-9a51-a0da43da6253.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41974 - "GET /api/seeds/images/75b38cec-1ed4-4906-abbb-4cd83f842eb7.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41972 - "GET /api/seeds/images/3f79cc73-15ca-486e-9092-17da5f710915.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41971 - "GET /api/seeds/images/5f162c21-adf5-461f-b2f4-150e89ed85d9.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41975 - "GET /api/seeds/images/d73a9146-4872-47bc-a286-c649f4f3574a.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41976 - "GET /api/seeds/images/774bf365-ccc2-4b9a-8e79-f38e6c763ca7.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41977 - "GET /api/seeds/images/ad66f72d-65a0-4825-8cb3-fd8b37f8c801.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41968 - "GET /api/seeds/images/f85d3149-2596-4a94-bdc6-12cd96abdcf2.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41964 - "GET /api/seeds/images/2f58740a-468a-4a43-8769-2a6d9cd3bf1f.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41979 - "GET /api/seeds/images/a199e035-544d-495b-9806-5e9c9b35819d.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41978 - "GET /api/seeds/images/6347b17a-9bee-4a6c-847f-293c3cbdb9ee.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41980 - "GET /api/seeds/images/08ed28fc-1902-4411-885c-054adb5948e1.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41981 - "GET /api/seeds/images/2beb6283-7444-4dd5-ae15-94058a19358c.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41968 - "GET /api/seeds/images/2d4b73f3-7aeb-47e4-92a3-73e1e8709d5b.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41964 - "GET /api/seeds/images/51f561ef-d7a2-4306-ab8d-1159d870a06c.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41983 - "GET /api/seeds/images/64377834-1c1b-4594-9e09-ea3fc77b3f9d.jpg HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41982 - "GET /api/seeds/images/731eee02-b6c3-4e44-a744-fe1463798276.jpg HTTP/1.1" 404 Not Found
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:56174 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41987 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41986 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41988 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41985 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41989 - "GET /api/seeds/images/b530e3c5-336c-43a8-923b-5f8f0d0935a3.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41985 - "OPTIONS /api/seeds/history/23 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history/23 HTTP/1.1" 404 Not Found
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:56175 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41985 - "DELETE /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41997 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41996 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41998 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41985 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:41999 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42000 - "GET /api/seeds/images/980693a6-d794-43d6-bc78-d53acc1d3d74.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42003 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42004 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42005 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42002 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:56176 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42010 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42012 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42009 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42011 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42013 - "GET /api/seeds/images/a91203b4-a355-4574-b41f-26bcb79fbb8f.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42024 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42025 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42026 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42027 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42029 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42030 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42031 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42032 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42035 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42037 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42034 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42036 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42039 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42040 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42039 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42041 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42049 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42050 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42052 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42051 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42055 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42058 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42056 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42057 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42063 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42064 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42066 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42065 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42072 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42075 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42073 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42074 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42085 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42086 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42088 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42087 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42095 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42096 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42097 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42095 - "GET /api/seeds/history HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61342 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42098 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42117 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42115 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42116 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42118 - "GET /api/seeds/images/5191679a-c67e-4d22-bd18-b977c82b5f5d.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42119 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42122 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42120 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42121 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61343 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42125 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42126 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42128 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42127 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42129 - "GET /api/seeds/images/78b548f6-0438-4f31-89f8-bd5e21ed1a96.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61344 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42132 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42134 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42131 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42133 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42135 - "GET /api/seeds/images/4db09eff-5e2f-4037-90c5-30383ebf0bc3.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42140 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42142 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42139 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42141 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61345 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42144 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42147 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42145 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42146 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42148 - "GET /api/seeds/images/566756c4-330e-46ff-94d0-f6fca264a1df.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61346 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42152 - "OPTIONS /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42153 - "OPTIONS /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42154 - "OPTIONS /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42155 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42153 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42154 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42152 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42155 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42156 - "GET /api/seeds/images/0b0d3b8d-05f7-419d-a46b-22350f047cab.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42163 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42165 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42162 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42164 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61347 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61348 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42180 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42182 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42179 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42181 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42187 - "GET /api/seeds/images/24bb3421-5105-4e3d-85f1-9ba09e682e4d.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42188 - "GET /api/seeds/images/9dc40675-6793-40c6-be6c-b66df1310d4b.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42190 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42192 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42189 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42191 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42191 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42189 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42189 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42189 - "GET /api/seeds/history HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:61349 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42197 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42199 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42196 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42198 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42200 - "GET /api/seeds/images/92e22194-196a-4b43-9a91-47b5d6e2e65f.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42202 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42203 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42205 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42204 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42214 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42215 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42215 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42214 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42220 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42221 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42222 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42223 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42226 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42225 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42227 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42228 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42231 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42233 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42230 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42232 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42236 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42238 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42235 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42237 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42240 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42241 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42243 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42242 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:49569 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42246 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42245 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42247 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42248 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42249 - "GET /api/seeds/images/8c4699d7-a35d-4ca8-adba-e30a3abc43cf.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42251 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42253 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42254 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42252 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42270 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42269 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42272 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42271 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42274 - "DELETE /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42274 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42274 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42275 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42277 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42276 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42276 - "OPTIONS /api/seeds/history/5 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42276 - "DELETE /api/seeds/history/5 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:42276 - "DELETE /api/seeds/history/5 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:42276 - "OPTIONS /api/seeds/history/6 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42276 - "DELETE /api/seeds/history/6 HTTP/1.1" 404 Not Found
+INFO:     10.77.55.183:42279 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42282 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42280 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42281 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42295 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42298 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42296 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42297 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42301 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42302 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42304 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42303 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42310 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42311 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42312 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42313 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42324 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42324 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42325 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42324 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42346 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42347 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42348 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42349 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42359 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42372 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42373 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42373 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42372 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42385 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42384 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42387 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42386 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42393 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42396 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42394 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42395 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42394 - "OPTIONS /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42395 - "OPTIONS /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42396 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42393 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42413 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42412 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42394 - "GET /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42395 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42413 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42393 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42412 - "GET /api/auth/users HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42396 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42413 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42396 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42417 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42420 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42418 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42419 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+Warning: Low seed detection confidence (0.000); continuing with image-based prediction.
+INFO:     10.77.55.247:51736 - "POST /api/seeds/capture?device_id=esp32-cam-1&filename=esp32-seed-frame.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42431 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42430 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42433 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42432 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42434 - "GET /api/seeds/images/7aeba34d-b4a4-4ad0-aa64-58f7360cf1ea.jpg HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42436 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42437 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42439 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42438 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42444 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42445 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42443 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42446 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42455 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42456 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42457 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42458 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42463 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42464 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42465 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42466 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42473 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42472 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42475 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42474 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42477 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42478 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42479 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42480 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42484 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42487 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42485 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42486 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42489 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42490 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42492 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42491 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42495 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42496 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42498 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42497 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42509 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42510 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42512 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42511 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42530 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42529 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42532 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42531 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42546 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42547 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42549 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42548 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42567 - "OPTIONS /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42567 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42568 - "OPTIONS /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42568 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42568 - "OPTIONS /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42567 - "OPTIONS /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42568 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42567 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42585 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42584 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42586 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42587 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42598 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42601 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42599 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42600 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42618 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42617 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42620 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42619 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42634 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42635 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42637 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42636 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42649 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42650 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42652 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42651 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42662 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42661 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42659 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42660 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42664 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42665 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42663 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42666 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42673 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42675 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42674 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42672 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42683 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42682 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42684 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42685 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42699 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42702 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42700 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42701 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42706 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42707 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42708 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42709 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42719 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42720 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42722 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42721 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42732 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42733 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42734 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42735 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42737 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42738 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42740 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42739 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42748 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42749 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42750 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42751 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42788 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42789 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42790 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42791 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42846 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42845 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42848 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42847 - "GET /api/seeds/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42896 - "GET /api/sensors/latest HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42897 - "GET /api/sensors/history?limit=60 HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42899 - "GET /api/seeds/history HTTP/1.1" 200 OK
+INFO:     10.77.55.183:42898 - "GET /api/seeds/latest HTTP/1.1" 200 OK
